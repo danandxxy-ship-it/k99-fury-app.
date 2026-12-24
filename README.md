@@ -2,9 +2,9 @@
 
 Navegador Android com bloqueio de anúncios, cofre de senhas, tradução no aparelho, downloads em várias partes e jogos Flash.
 
-**[Baixar a versão mais nova](https://github.com/danandxxy-ship-it/k99-fury-app./releases/latest)**
+**[Baixar o K99 FURY 1.4.0](https://github.com/danandxxy-ship-it/k99-fury-app./releases/download/v1.4.0/K99-FURY-arm64.apk)** ou [ver todas as versões](https://github.com/danandxxy-ship-it/k99-fury-app./releases)
 
-Baixe `K99-FURY-arm64.apk` e abra no celular. O arquivo de 32 bits é só para aparelhos antigos. Precisa de Android 8 ou mais novo.
+Baixe `K99-FURY-arm64.apk` e abra no celular. Precisa de Android 8 ou mais novo e de um celular de 64 bits, como quase todos desde 2017.
 
 Depois de instalado, o próprio navegador avisa quando sai versão nova, mostra o que mudou e atualiza. Suas abas, senhas e favoritos continuam lá.
 

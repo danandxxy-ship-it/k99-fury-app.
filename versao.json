@@ -61,11 +61,6 @@
    "url": "https://github.com/danandxxy-ship-it/k99-fury-app./releases/download/v1.4.0/K99-FURY-arm64.apk",
    "sha256": "6a1e9f5e7a586c7b0705a9bd8066f80d8801bf2d21c96d402f556c237df1b2f8",
    "tamanho": 217043750
-  },
-  "armeabi-v7a": {
-   "url": "https://github.com/danandxxy-ship-it/k99-fury-app./releases/download/v1.4.0/K99-FURY-celular-antigo-32bits.apk",
-   "sha256": "6f13364c28fec406f267e74bdf1e30adb4e7d1f8c319b909584078fdfd5f6e95",
-   "tamanho": 175753262
   }
  }
 }
