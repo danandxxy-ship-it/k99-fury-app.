@@ -1,66 +1,38 @@
 {
- "codigo": 9,
- "versao": "1.4.0",
+ "codigo": 10,
+ "versao": "1.5.0",
  "data": "24/12/2026",
  "notas": [
   [
-   "Permissões de cada site",
-   "Câmera, microfone, localização, notificações, som, janelas e mais. Escolha sempre, só desta vez ou nunca, e mude depois tocando no escudo."
+   "Página inicial de verdade",
+   "Ela não é mais uma aba. O navegador abre nela, e o botão da casinha leva até ela sem fechar a página em que você estava."
   ],
   [
-   "Notificações de sites",
-   "Sites que você autorizar avisam mesmo com a página fechada."
+   "Páginas abertas",
+   "Volte com um toque para qualquer página, direto da inicial."
   ],
   [
-   "Cartões e endereços",
-   "Toque no campo do CEP ou do cartão e escolha qual usar. O número fica trancado pela sua digital ou PIN."
+   "Mais visitados",
+   "Os sites que você mais abre aparecem na inicial. A lista vem do histórico deste aparelho e pode ser desligada."
   ],
   [
-   "Entrar com passkey",
-   "Crie e use passkeys nos sites que aceitam, só com a digital ou o PIN."
+   "Sugestões ao digitar",
+   "Comece a escrever e o endereço se completa: sites que você já abriu, favoritos, abas abertas e os mais conhecidos. Nada do que você digita sai do aparelho por causa disso."
   ],
   [
-   "QR Code",
-   "Leia pela câmera ou de uma imagem, inclusive Pix e Wi-Fi, e crie o código da página aberta."
+   "Verificações de segurança",
+   "O bloqueador não toca mais nas telas de \"não sou um robô\" de lojas e logins."
   ],
   [
-   "Favoritos com pastas",
-   "Agora têm botão próprio no menu, busca e pastas. A importação do Chrome mantém as pastas."
-  ],
-  [
-   "Histórico por dia",
-   "Apague um dia, um período, entre duas datas ou tudo de uma vez."
-  ],
-  [
-   "Senhas",
-   "Ignore avisos, marque várias e apague de uma vez."
-  ],
-  [
-   "Aviso de versão nova",
-   "O navegador avisa, mostra o que mudou, baixa e instala."
-  ],
-  [
-   "Letra dos sites",
-   "Ajuste o tamanho em Configurações, Aparência."
-  ],
-  [
-   "Corrigido: login automático",
-   "Depois da digital, usuário e senha entram na página."
-  ],
-  [
-   "Corrigido: página recarregando",
-   "Ao minimizar e voltar, a página continua como estava."
-  ],
-  [
-   "Corrigido: localização",
-   "Sites não conseguiam a sua localização no Android 12 em diante."
+   "Do seu jeito",
+   "Em Configurações, Página inicial, escolha abrir nela ou na última página."
   ]
  ],
  "arquivos": {
   "arm64-v8a": {
-   "url": "https://github.com/danandxxy-ship-it/k99-fury-app./releases/download/v1.4.0/K99-FURY-arm64.apk",
-   "sha256": "6a1e9f5e7a586c7b0705a9bd8066f80d8801bf2d21c96d402f556c237df1b2f8",
-   "tamanho": 217043750
+   "url": "https://github.com/danandxxy-ship-it/k99-fury-app./releases/download/v1.5.0/K99-FURY-arm64.apk",
+   "sha256": "67d4e82a1b543b9f792c0da9f3d848b8481c0cc9f9dc0f7d40007a801713b83e",
+   "tamanho": 217077575
   }
  }
 }
